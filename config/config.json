@@ -1,0 +1,15 @@
+{
+  "build": "eugq-d600dc",
+  "stack": [
+    "lua",
+    "php",
+    "java"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 728,
+  "rev": "dapy-bcda"
+}
